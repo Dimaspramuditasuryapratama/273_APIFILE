@@ -31,3 +31,6 @@ C. Mengubah Genre
 9. Pengujian DELETE Genre
 <img width="563" height="599" alt="image" src="https://github.com/user-attachments/assets/8a336698-f3b2-40c3-9f63-2cddd4615656" />
 
+uploads gambar
+<img width="560" height="561" alt="image" src="https://github.com/user-attachments/assets/6609682a-56ae-487a-8b47-f3dc312a0031" />
+
